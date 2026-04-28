@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=TikTok
+Exec=waydroid app launch com.zhiliaoapp.musically
+Icon=/home/amvzen/.local/share/waydroid/data/icons/com.zhiliaoapp.musically.png
+Categories=X-WayDroid-App;
+X-Purism-FormFactor=Workstation;Mobile;
+Actions=app-settings;
+
+[Desktop Action app-settings]
+Name=App Settings
+Exec=waydroid app intent android.settings.APPLICATION_DETAILS_SETTINGS package:com.zhiliaoapp.musically
+Icon=/home/amvzen/.local/share/waydroid/data/icons/com.android.settings.png
